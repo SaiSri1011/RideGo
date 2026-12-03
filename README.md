@@ -18,6 +18,22 @@ RideGo is a frontend-based bike and scooter booking web application inspired by 
 - JavaScript
 - Local Storage
 
+  
+## Screenshots
+
+### Customer Dashboard
+![Customer Dashboard](cust_dashboard.png)
+
+![Customer Dashboard - Booking](cust1_dashboard.png)
+
+### Driver Dashboard
+![Driver Dashboard](driver_dashboard.png)
+
+![Driver Dashboard - Ride Management](Driver1_dashboard.png)
+
+### Admin Dashboard
+![Admin Dashboard](admin_dashboard.png)
+
 ## Project Type
 Frontend Prototype
 
