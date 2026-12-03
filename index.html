@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike Taxi Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>RideGo</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Book a Ride</a>
+            <a href="#">Become a Driver</a>
+            <a href="#account">Login / Register</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Your Ride, Your Way!</h1>
+            <p>Fast, affordable and convenient bike rides.</p>
+            <button onclick="showBooking()">Book Your Ride</button>
+        </div>
+    </section>
+
+    <section class="booking role-section" id="booking">
+        <h2>Book Your Bike Taxi</h2>
+
+        <input type="text" id="pickup" placeholder="Enter pickup location">
+        <input type="text" id="destination" placeholder="Enter destination">
+
+        <select id="vehicle">
+            <option value="Bike">Bike</option>
+            <option value="Scooter">Scooter</option>
+        </select>
+
+
+        <button onclick="calculateFare()">Calculate Fare</button>
+        <h3 id="fare"></h3>
+        <button id="confirmBtn" onclick="confirmBooking()" style="display:none;">
+    Confirm Booking
+</button>
+
+<h3 id="bookingStatus"></h3>
+    </section>
+
+<section class="driver-dashboard role-section" id="driverDashboard">
+    <h2>Driver Dashboard</h2>
+    <p class="dashboard-subtitle">Welcome, Driver!</p>
+
+
+<div class="driver-stats">
+    <div class="stat-card">
+        <h3 id="completedRides">0</h3>
+        <p>Completed Rides</p>
+    </div>
+
+    <div class="stat-card">
+        <h3 id="driverEarnings">₹0</h3>
+        <p>Total Earnings</p>
+    </div>
+
+    <div class="stat-card">
+        <h3 id="activeRides">0</h3>
+        <p>Active Rides</p>
+    </div>
+</div>
+
+
+    <h3 class="requests-heading">Available Ride Requests</h3>
+
+    <div id="requestsContainer">
+    <p>No new ride requests available.</p>
+</div>
+</section>
+
+<section class="admin-dashboard role-section" id="adminDashboard">
+    <h2>Admin Dashboard</h2>
+    <p class="dashboard-subtitle">Manage your RideGo platform</p>
+
+    
+<div class="admin-stats">
+    <div class="admin-card">
+        <h3 id="bookingCount">0</h3>
+        <p>Total Bookings</p>
+    </div>
+
+    <div class="admin-card">
+        <h3 id="pendingCount">0</h3>
+        <p>Pending Rides</p>
+    </div>
+
+    <div class="admin-card">
+        <h3 id="acceptedCount">0</h3>
+        <p>Accepted Rides</p>
+    </div>
+</div>
+
+<h3>Recent Bookings</h3>
+<div id="adminBookings"></div>
+
+
+        <div class="admin-card">
+            <h3 id="driverCount">0</h3>
+            <p>Total Drivers</p>
+        </div>
+
+        <div class="admin-card">
+            <h3 id="bookingCount">0</h3>
+            <p>Total Bookings</p>
+        </div>
+    </div>
+
+    <h3>Platform Management</h3>
+
+    <div class="admin-actions">
+        <button onclick="showAdminMessage('Customer Management')">
+            Manage Customers
+        </button>
+
+        <button onclick="showAdminMessage('Driver Management')">
+            Manage Drivers
+        </button>
+
+        <button onclick="showAdminMessage('Booking Management')">
+            Manage Bookings
+        </button>
+    </div>
+
+    <p id="adminMessage"></p>
+</section>
+
+<section class="account-section" id="account">
+    <h2>Welcome to RideGo</h2>
+    <p>Create an account or login to continue.</p>
+
+    <div class="account-box">
+        <h3>Create Your Account</h3>
+
+        <input type="text" id="userName" placeholder="Enter your full name">
+
+        <input type="email" id="userEmail" placeholder="Enter your email">
+
+        <input type="password" id="userPassword" placeholder="Create password">
+
+        <select id="userRole">
+    <option value="Customer">Customer</option>
+    <option value="Driver">Driver</option>
+    <option value="Admin">Admin</option>
+        </select>
+
+        <button onclick="registerUser()">Register</button>
+
+        <hr>
+
+        <h3>Already have an account?</h3>
+
+        <input type="email" id="loginEmail" placeholder="Enter your email">
+
+        <input type="password" id="loginPassword" placeholder="Enter your password">
+
+        <button onclick="loginUser()">Login</button>
+
+        <p id="accountMessage"></p>
+        <button id="logoutBtn" onclick="logoutUser()" style="display:none;">
+    Logout
+</button>
+    </div>
+</section>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,339 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f6fa;
+    color: #222;
+}
+
+header {
+    background: #171717;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #f5c518;
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #f5c518;
+}
+
+.hero {
+    min-height: 380px;
+    background: linear-gradient(120deg, #171717, #424242);
+    display: flex;
+    align-items: center;
+    padding: 50px 10%;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+button {
+    background: #f5c518;
+    color: #171717;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e2b400;
+}
+
+.booking {
+    background: white;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.booking h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.booking input,
+.booking select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.booking button {
+    width: 100%;
+}
+
+#fare {
+    margin-top: 20px;
+    text-align: center;
+    color: #16803c;
+}
+
+.driver-dashboard {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.driver-dashboard h2 {
+    text-align: center;
+}
+
+.dashboard-subtitle {
+    text-align: center;
+    margin: 10px 0 25px;
+    color: #666;
+}
+
+.driver-stats {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    flex: 1;
+    background: #f5f6fa;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.stat-card h3 {
+    color: #c49b00;
+    margin-bottom: 8px;
+}
+
+.requests-heading {
+    margin-bottom: 15px;
+}
+
+.ride-request {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.ride-request p {
+    margin: 12px 0;
+}
+
+.ride-request button {
+    margin-top: 10px;
+}
+
+.ride-message {
+    color: green;
+    font-weight: bold;
+}
+
+.admin-dashboard {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.admin-dashboard h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.admin-dashboard > h3 {
+    margin-bottom: 15px;
+}
+
+.admin-stats {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0 35px;
+}
+
+.admin-card {
+    flex: 1;
+    background: #f5f6fa;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.admin-card h3 {
+    color: #c49b00;
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.admin-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+#adminMessage {
+    margin-top: 20px;
+    color: green;
+    font-weight: bold;
+}
+
+.account-section {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.account-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.account-section > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.account-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.account-box h3 {
+    margin: 15px 0;
+}
+
+.account-box input,
+.account-box select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.account-box button {
+    width: 100%;
+    margin: 10px 0;
+}
+
+.account-box hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+#accountMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+.role-section {
+    display: none;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 300px;
+        padding: 40px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .booking,
+    .driver-dashboard,
+    .admin-dashboard,
+    .account-section {
+        width: 90%;
+        margin: 25px auto;
+    }
+
+    .driver-stats,
+    .admin-stats {
+        flex-direction: column;
+    }
+
+    .admin-actions {
+        flex-direction: column;
+    }
+    .admin-actions button {
+        width: 100%;
+    }
+}
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 28px;
+    }
+    .hero-content p {
+        font-size: 15px;
+    }
+    .booking,
+    .driver-dashboard,
+    .admin-dashboard,
+    .account-box {
+        padding: 20px;
+    }
+}
